@@ -139,7 +139,7 @@ GEM
       rack (>= 3.0, < 3.2)
     rackup (2.2.1)
       rack (>= 3)
-    rake (13.3.0)
+    rake (13.3.1)
     rb-fsevent (0.11.2)
     rb-inotify (0.11.1)
       ffi (~> 1.0)
@@ -187,7 +187,7 @@ DEPENDENCIES
   middleman-livereload
   middleman-syntax
   pry
-  rake (~> 13.0)
+  rake (~> 13.3)
   sassc (~> 2.4)
 
 BUNDLED WITH
