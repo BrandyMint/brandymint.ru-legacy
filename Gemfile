@@ -6,7 +6,7 @@ gem "middleman-core", "~> 4.5"
 
 # Build tools
 gem 'builder'
-gem 'rake', "~> 13.0"
+gem 'rake', "~> 13.3"
 
 # Markdown support
 gem 'kramdown'
